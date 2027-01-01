@@ -4,35 +4,39 @@
 
 <p align="center">
   <img alt="Location" src="https://img.shields.io/badge/based_in-Canada-0b0f17?style=flat-square&labelColor=161b22">
-  <img alt="Focus" src="https://img.shields.io/badge/focus-full--stack_·_game_servers_·_AI-0b0f17?style=flat-square&labelColor=161b22&color=ffb547">
+  <img alt="Focus" src="https://img.shields.io/badge/focus-full--stack_·_game_servers_·_AI_·_desktop-0b0f17?style=flat-square&labelColor=161b22&color=ffb547">
   <img alt="Status" src="https://img.shields.io/badge/status-building-0b0f17?style=flat-square&labelColor=161b22&color=28c840">
 </p>
 
 ## About me
 
-I build things end to end: the website people land on, the account panel behind it, the game server it talks to, and the scripts that keep it all running on a Linux box.
+I build things end to end: the website people land on, the account panel behind it, the game server it talks to, the Windows apps next to it, and the scripts that keep it all running on a Linux box.
 
 - 🎮 Building **V-Roleplay** end to end: a Turkish MTA:SA roleplay server (~248k lines of Lua) and its web platform
-- 🎙️ Working on **Asistan**, a Turkish voice assistant for Windows with a multi-provider AI layer
+- 🎙️ Developing **Asistan**, a Turkish voice assistant for Windows that runs on local and cloud AI models
+- 🧠 Creating AI characters, mini-games and interactive systems inside online games
+- 🖥️ Shipping small Windows tools in C#, most recently **Gazi Renk** and **Auto Clicker**
 - 🤖 Running my own bots and automation services on a self-managed VDS
 - 🧭 I care about security, honest data (no fake numbers on a dashboard) and tools that are easy to run
 
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,php,laravel,ts,js,astro,cs,lua,html&theme=dark" alt="Languages and frameworks">
+  <img src="https://skillicons.dev/icons?i=py,cs,dotnet,php,laravel,ts,js,astro,react,lua&theme=dark" alt="Languages and frameworks">
   <br>
-  <img src="https://skillicons.dev/icons?i=css,mysql,linux,bash,powershell,git,githubactions,discord,vscode&theme=dark" alt="Tools and platforms">
+  <img src="https://skillicons.dev/icons?i=html,css,mysql,sqlite,linux,bash,powershell,git,githubactions,vscode&theme=dark" alt="Tools and platforms">
 </p>
 
 | Area | What I use |
 | --- | --- |
 | **Frontend** | Astro, TypeScript, React, HTML/CSS |
 | **Backend** | Laravel, PHP 8, Python (Flask), Node.js, REST APIs |
-| **Data** | MariaDB / MySQL |
-| **Game dev** | MTA:SA Lua resources (server and client), binary game protocols, C# |
-| **AI** | LLM routing across providers, voice pipelines |
+| **Desktop** | C#, .NET 10, .NET Framework, WPF, Win32 APIs, Direct3D 11 |
+| **Data** | MariaDB / MySQL, SQLite |
+| **Game dev** | MTA:SA Lua resources (server and client), binary game protocols, in-game logic |
+| **AI** | LLM routing across local and cloud models, Whisper speech-to-text, agents with memory |
 | **Ops** | Linux VDS, shell and PowerShell automation, GitHub Actions, git-crypt |
+| **Security** | Semgrep, gitleaks, OWASP ZAP, dependency audits |
 
 ## Featured work
 
@@ -41,23 +45,23 @@ I build things end to end: the website people land on, the account panel behind 
     <td width="50%" valign="top">
       <h3>🎮 V-Roleplay Game Server</h3>
       <p>The full server codebase of a Turkish MTA:SA text roleplay server, written and rewritten by me.</p>
-      <p><b>185 resources · ~1,100 Lua files · ~248k lines.</b> Accounts, factions, banking, businesses, property, vehicles (fuel, tax, plates, tuning), items and inventory, phone, prison, payday, anti-cheat, logs, Discord integration and a full DX interface layer.</p>
+      <p><b>185 resources · ~1,100 Lua files · ~248k lines.</b> Accounts, factions, banking, businesses, property, vehicles, inventory, phone, prison, payday, anti-cheat, logs, Discord integration and a full DX interface layer.</p>
       <p>
-        <img src="https://img.shields.io/badge/Lua-0b0f17?style=flat-square&logo=lua&logoColor=white">
-        <img src="https://img.shields.io/badge/MTA:SA-0b0f17?style=flat-square">
-        <img src="https://img.shields.io/badge/MySQL-0b0f17?style=flat-square&logo=mysql&logoColor=white">
+        <img alt="Lua" src="https://img.shields.io/badge/Lua-0b0f17?style=flat-square&logo=lua&logoColor=white">
+        <img alt="MTA:SA" src="https://img.shields.io/badge/MTA:SA-0b0f17?style=flat-square">
+        <img alt="MySQL" src="https://img.shields.io/badge/MySQL-0b0f17?style=flat-square&logo=mysql&logoColor=white">
       </p>
-      <sub>🔒 private repository</sub>
+      <sub>🔒 private codebase</sub>
     </td>
     <td width="50%" valign="top">
       <h3>🏙️ V-Roleplay Web</h3>
-      <p>Official website for the same server: a fast, SEO-friendly landing site, a player account panel and live city data pulled from the game database.</p>
-      <p>Sign-up with e-mail verification and 2FA, game-account linking, characters, admin panel, live economy and leaderboards.</p>
+      <p>The platform around the server: an SEO-friendly landing site, a player account panel and live city data read from the game database.</p>
+      <p>2FA sign-in, game-account linking, characters, admin panel and a <b>support ticket system</b> with role separation and Discord notifications. Automated security checks: Semgrep, gitleaks, dependency audits and OWASP ZAP.</p>
       <p>
-        <img src="https://img.shields.io/badge/Astro-0b0f17?style=flat-square&logo=astro&logoColor=white">
-        <img src="https://img.shields.io/badge/TypeScript-0b0f17?style=flat-square&logo=typescript&logoColor=3178c6">
-        <img src="https://img.shields.io/badge/Laravel-0b0f17?style=flat-square&logo=laravel&logoColor=ff2d20">
-        <img src="https://img.shields.io/badge/MariaDB-0b0f17?style=flat-square&logo=mariadb&logoColor=white">
+        <img alt="Astro" src="https://img.shields.io/badge/Astro-0b0f17?style=flat-square&logo=astro&logoColor=white">
+        <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0b0f17?style=flat-square&logo=typescript&logoColor=3178c6">
+        <img alt="Laravel" src="https://img.shields.io/badge/Laravel-0b0f17?style=flat-square&logo=laravel&logoColor=ff2d20">
+        <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-0b0f17?style=flat-square&logo=mariadb&logoColor=white">
       </p>
       <sub>🔒 private repository</sub>
     </td>
@@ -65,53 +69,84 @@ I build things end to end: the website people land on, the account panel behind 
   <tr>
     <td width="50%" valign="top">
       <h3>🎙️ Asistan</h3>
-      <p>A personal, Turkish-language voice assistant for Windows, designed around safety from day one.</p>
-      <p>Multi-process design (watchdog, core, executor, voice), an AI router with a quota ledger and a privacy gate, validated and reversible settings, masked action logs and a global emergency-stop hotkey.</p>
+      <p>A Turkish voice assistant for Windows, designed around safety from day one.</p>
+      <p>Wake word and local Whisper speech-to-text, controlled PC actions behind a permission gate, on-demand screen understanding, memory, automations and scheduled tasks that resume after a restart. Routes between local and cloud models with a privacy gate, and has a global emergency-stop hotkey.</p>
+      <p><b>150+ test files</b> covering each stage's acceptance criteria.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python_3.12-0b0f17?style=flat-square&logo=python&logoColor=ffd43b">
-        <img src="https://img.shields.io/badge/pydantic-0b0f17?style=flat-square&logo=pydantic&logoColor=e92063">
-        <img src="https://img.shields.io/badge/pytest-0b0f17?style=flat-square&logo=pytest&logoColor=0a9edc">
+        <img alt="Python 3.12" src="https://img.shields.io/badge/Python_3.12-0b0f17?style=flat-square&logo=python&logoColor=ffd43b">
+        <img alt="Whisper" src="https://img.shields.io/badge/Whisper-0b0f17?style=flat-square">
+        <img alt="pydantic" src="https://img.shields.io/badge/pydantic-0b0f17?style=flat-square&logo=pydantic&logoColor=e92063">
+        <img alt="pytest" src="https://img.shields.io/badge/pytest-0b0f17?style=flat-square&logo=pytest&logoColor=0a9edc">
       </p>
       <sub>🔒 private repository</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🔌 Game Protocols &amp; Marketplace Tools</h3>
+      <h3>🧠 In-Game AI &amp; Logic Systems</h3>
+      <p>AI agents and game logic for an online social game.</p>
       <ul>
-        <li>A from-scratch client for an ENet (UDP) game protocol: range-coder compression, checksums, fragment reassembly and a two-stage handshake, verified byte for byte against thousands of captured packets.</li>
-        <li>A clientless multi-session manager that speaks another game's binary TCP protocol, plus an in-game AI chat agent backed by Gemini.</li>
-        <li>An autonomous NFT marketplace agent on Immutable X: auto-undercut and auto-raise, wallet tracking, Discord alerts.</li>
+        <li>A chat character with memory, backed by Gemini, and a web panel to run it.</li>
+        <li>A <b>72×40 in-game video wall</b> that plays images, GIFs and animations uploaded from the browser.</li>
+        <li>Complete multiplayer mini-games: rounds, teams, finals, rewards and leaderboards.</li>
       </ul>
-      <p>Web control panels behind IP allowlists and auth, with unit and integration tests.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-0b0f17?style=flat-square&logo=python&logoColor=ffd43b">
-        <img src="https://img.shields.io/badge/Wireshark-0b0f17?style=flat-square&logo=wireshark&logoColor=1679a7">
-        <img src="https://img.shields.io/badge/Node.js-0b0f17?style=flat-square&logo=nodedotjs&logoColor=5fa04e">
-        <img src="https://img.shields.io/badge/React-0b0f17?style=flat-square&logo=react&logoColor=61dafb">
-        <img src="https://img.shields.io/badge/Java-0b0f17?style=flat-square&logo=openjdk&logoColor=white">
+        <img alt="Python" src="https://img.shields.io/badge/Python-0b0f17?style=flat-square&logo=python&logoColor=ffd43b">
+        <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0b0f17?style=flat-square&logo=javascript&logoColor=f7df1e">
+        <img alt="C#" src="https://img.shields.io/badge/C%23-0b0f17?style=flat-square&logo=dotnet&logoColor=a371f7">
+        <img alt="Gemini" src="https://img.shields.io/badge/Gemini-0b0f17?style=flat-square&logo=googlegemini&logoColor=8e75b2">
       </p>
       <sub>🔒 private repository</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📈 TikTok Live Profile Analytics</h3>
-      <p>A small dashboard that pulls a TikTok profile's public numbers on demand and shows them in one place, using a headless browser on the backend.</p>
+      <h3>🎨 Gazi Renk</h3>
+      <p>Per-game display color profiles for Windows. Vibrance, brightness, contrast, gamma and temperature change only while the chosen game is in front, then return to normal.</p>
+      <p>NVIDIA NvAPI and gamma ramps in full screen, a Direct3D 11 overlay in windowed mode, crash-safe color restore and its own installer. Never touches game memory.</p>
       <p>
-        <img src="https://img.shields.io/badge/Flask-0b0f17?style=flat-square&logo=flask&logoColor=white">
-        <img src="https://img.shields.io/badge/Playwright-0b0f17?style=flat-square&logo=playwright&logoColor=2ead33">
-        <img src="https://img.shields.io/badge/JavaScript-0b0f17?style=flat-square&logo=javascript&logoColor=f7df1e">
+        <img alt="C#" src="https://img.shields.io/badge/C%23-0b0f17?style=flat-square&logo=dotnet&logoColor=a371f7">
+        <img alt="WPF" src="https://img.shields.io/badge/WPF-0b0f17?style=flat-square">
+        <img alt=".NET Framework 4.8" src="https://img.shields.io/badge/.NET_Framework_4.8-0b0f17?style=flat-square&logo=dotnet&logoColor=a371f7">
+        <img alt="Direct3D 11" src="https://img.shields.io/badge/Direct3D_11-0b0f17?style=flat-square">
       </p>
       <sub>🔒 private repository</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 Bots &amp; Automation</h3>
-      <p>Discord tooling for message archiving and search: real-time and backfill collection into SQLite, keyword, regex and link filters, and notification relays.</p>
-      <p>Plus tracking services and AI integrations, all self-hosted on a Linux VDS with encrypted, versioned backups.</p>
+      <h3>🖱️ Auto Clicker</h3>
+      <p>Desktop automation for Windows: clicks, key rules, text typing and a macro recorder with step-by-step editing.</p>
+      <p>Intervals from 1 ms to 7 days, many rules running at once, configurable hotkeys and one key that stops everything. No external dependencies, with engine, service and desktop tests.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-0b0f17?style=flat-square&logo=python&logoColor=ffd43b">
-        <img src="https://img.shields.io/badge/JavaScript-0b0f17?style=flat-square&logo=javascript&logoColor=f7df1e">
-        <img src="https://img.shields.io/badge/C%23-0b0f17?style=flat-square&logo=dotnet&logoColor=a371f7">
-        <img src="https://img.shields.io/badge/Linux-0b0f17?style=flat-square&logo=linux&logoColor=white">
+        <img alt="C#" src="https://img.shields.io/badge/C%23-0b0f17?style=flat-square&logo=dotnet&logoColor=a371f7">
+        <img alt=".NET 10" src="https://img.shields.io/badge/.NET_10-0b0f17?style=flat-square&logo=dotnet&logoColor=a371f7">
+        <img alt="WPF" src="https://img.shields.io/badge/WPF-0b0f17?style=flat-square">
+      </p>
+      <sub>🔒 private repository</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔌 Game Protocols &amp; Marketplace Tools</h3>
+      <ul>
+        <li>A from-scratch client for an ENet (UDP) game protocol: compression, checksums, fragment reassembly and a two-stage handshake, verified byte for byte against captured packets.</li>
+        <li>A multi-session manager that speaks a binary TCP protocol directly.</li>
+        <li>An NFT marketplace agent on Immutable X: automatic repricing, wallet tracking and alerts.</li>
+      </ul>
+      <p>
+        <img alt="Python" src="https://img.shields.io/badge/Python-0b0f17?style=flat-square&logo=python&logoColor=ffd43b">
+        <img alt="Node.js" src="https://img.shields.io/badge/Node.js-0b0f17?style=flat-square&logo=nodedotjs&logoColor=5fa04e">
+        <img alt="React" src="https://img.shields.io/badge/React-0b0f17?style=flat-square&logo=react&logoColor=61dafb">
+        <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-0b0f17?style=flat-square&logo=wireshark&logoColor=1679a7">
+      </p>
+      <sub>🔒 private repository</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Bots, Data &amp; Automation</h3>
+      <p>Discord tooling for message archiving and search, with SQLite storage, keyword, regex and link filters, and notification relays.</p>
+      <p>A TikTok profile analytics dashboard, and tracking services, self-hosted on a Linux VDS with versioned backups and encrypted secrets.</p>
+      <p>
+        <img alt="Python" src="https://img.shields.io/badge/Python-0b0f17?style=flat-square&logo=python&logoColor=ffd43b">
+        <img alt="Flask" src="https://img.shields.io/badge/Flask-0b0f17?style=flat-square&logo=flask&logoColor=white">
+        <img alt="SQLite" src="https://img.shields.io/badge/SQLite-0b0f17?style=flat-square&logo=sqlite&logoColor=4db6e2">
+        <img alt="Linux" src="https://img.shields.io/badge/Linux-0b0f17?style=flat-square&logo=linux&logoColor=white">
       </p>
       <sub>🔒 private repository</sub>
     </td>
